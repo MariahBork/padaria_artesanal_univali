@@ -1,5 +1,8 @@
 # Artisan Bakery Website
 
+
+> **Live demo:** https://mariahbork.github.io/padaria_artesanal_univali/
+
 A six-page institutional website for an artisan bakery, built in **plain HTML** — no CSS
 file, no framework. The assignment was to practise structure and navigation using only
 HTML, which means working with presentational attributes and learning firsthand why
